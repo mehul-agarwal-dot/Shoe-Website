@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HASTE — Shoes built for the next step</title>
+<meta name="description" content="HASTE: a concept sneaker store with a real-time 3D shoe, a rack you can browse, a working bag and checkout flow, and scroll-driven animation.">
+<meta property="og:title" content="HASTE: Shoes built for the next step">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2338E8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;800;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<noscript><p style="padding:40px;font:20px sans-serif">HASTE needs JavaScript to show the 3D shoes and the shop.</p></noscript>
+<div id="ld"><b class="d" id="pc">0</b></div>
+<div id="cur"></div>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="shoe" viewBox="0 0 620 300"><g>
+<path d="M40 215 Q36 262 90 264 L520 264 Q590 262 596 218 L596 204 L40 204Z" fill="#F2EFE8"/>
+<path d="M40 238 Q300 252 596 230" stroke="#0D0F2B" stroke-width="5" fill="none" opacity=".25"/>
+<path d="M62 206 L58 150 Q58 118 92 112 L150 106 Q190 100 214 70 L246 38 Q262 28 284 40 L330 82 Q372 122 440 136 Q530 152 580 190 L596 206Z" fill="var(--shoe)"/>
+<path d="M62 206 L58 150 Q58 120 92 112 L150 106 L140 206Z" fill="#0D0F2B" opacity=".18"/>
+<path d="M440 136 Q520 152 580 190 L596 206 L470 206 Q470 160 440 136Z" fill="var(--acc)"/>
+<path d="M120 196 Q260 120 420 190" stroke="var(--acc)" stroke-width="9" fill="none" stroke-linecap="round"/>
+<g stroke="#F2EFE8" stroke-width="7" stroke-linecap="round"><path d="M252 52 L292 76"/><path d="M276 82 L316 102"/><path d="M302 108 L346 124"/><path d="M332 130 L376 142"/></g>
+<path d="M86 252 L520 252" stroke="var(--acc)" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round"/>
+</g></symbol></defs></svg>
+<div id="pb"></div>
+<nav><span class="d" data-brand>HASTE</span><div><a href="#ex">Examine</a><a href="#rack">Rack</a><a href="#buy">Get yours</a><button id="cb" aria-label="Open bag">Bag <span id="cc">0</span></button></div></nav>
+
+<header class="hero" id="top">
+ <div class="stick">
+  <div class="giant d" aria-label="HASTE"><span>H</span><span style="transition-delay:.06s">A</span><span style="transition-delay:.12s">S</span><span style="transition-delay:.18s">T</span><span style="transition-delay:.24s">E</span></div>
+  <canvas id="c1" role="img" aria-label="3D HASTE Tide sneaker"></canvas>
+  <p class="tag tl">Light enough to forget. Fast enough to remember.</p>
+  <p class="tag tr">The Tide 01<br><em>Made in Porto, 212 g</em></p>
+  <div class="scrl">scroll</div>
+ </div>
+</header>
+
+<div class="mq" aria-hidden="true"><div>
+ <span class="d">Run late <i>on purpose</i></span><span class="d">212 grams <i>of nerve</i></span><span class="d">Walk like <i>you mean it</i></span><span class="d">Run late <i>on purpose</i></span><span class="d">212 grams <i>of nerve</i></span><span class="d">Walk like <i>you mean it</i></span>
+</div></div>
+
+<section class="asm" id="assemble"><div class="stick">
+ <canvas id="c4" aria-label="A 3D shoe assembling itself as you scroll"></canvas>
+ <div class="acap"><span class="d" id="an">01</span><h2 class="d" id="at">Start with the sole.</h2><p id="ap">Thin grip rubber, only 2 mm.</p></div>
+ <div class="adots" id="ad" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+</div></section>
+
+<section class="sec" id="ex">
+ <h2 class="d sp">Pick it up.<br>Turn it over.</h2>
+ <div class="split r">
+  <div class="stage" id="stg">
+   <canvas id="c2" aria-label="Interactive 3D shoe. Drag to rotate."></canvas>
+   <button class="hp" data-i="0" aria-label="Knit upper">1</button>
+   <button class="hp" data-i="1" aria-label="Lacing">2</button>
+   <button class="hp" data-i="2" aria-label="Heel lock">3</button>
+   <button class="hp" data-i="3" aria-label="Midsole">4</button>
+   <button class="hp" data-i="4" aria-label="Toe guard">5</button>
+   <span class="hint">Drag to spin. Tap a dot to look closer.</span>
+  </div>
+  <div>
+   <div class="cn" id="cn" aria-live="polite">Tide</div>
+   <div class="sw" role="group" aria-label="Colorway">
+    <button style="--c:#2338E8" aria-label="Tide" aria-pressed="true" data-n="Tide" data-bg="#2338E8" data-s="#F2EFE8" data-a="#FFB3C7"></button>
+    <button style="--c:#E8441F" aria-label="Ember" aria-pressed="false" data-n="Ember" data-bg="#E8441F" data-s="#0D0F2B" data-a="#F2EFE8"></button>
+    <button style="--c:#1F5A43" aria-label="Moss" aria-pressed="false" data-n="Moss" data-bg="#1F5A43" data-s="#E4EE7A" data-a="#FFB3C7"></button>
+    <button style="--c:#F2B5C8" aria-label="Petal" aria-pressed="false" data-n="Petal" data-bg="#F2B5C8" data-s="#FFFFFF" data-a="#2338E8"></button>
+   </div>
+   <div id="info"><h3>Every detail, up close</h3><p>Spin the shoe with your finger or mouse. The dots mark what we are proudest of.</p></div>
+   <a class="btn" href="#buy">Get yours — from $148</a>
+  </div>
+ </div>
+</section>
+
+<section class="story" id="story">
+ <div class="stick">
+  <div class="bgc" style="--bgc:#0D0F2B"></div><div class="bgc" style="--bgc:#FFB3C7"></div><div class="bgc" style="--bgc:#F2EFE8"></div>
+  <article class="chp" style="--tc:#F2EFE8"><span class="num d">01</span><h3 class="d">Knit.</h3><p>One seamless piece, knit from 14 recycled bottles. No seams where your foot bends.</p></article>
+  <article class="chp" style="--tc:#0D0F2B"><span class="num d">02</span><h3 class="d">Foam.</h3><p>A recycled midsole that is soft on landing and quick on the push-off.</p></article>
+  <article class="chp" style="--tc:#0D0F2B"><span class="num d">03</span><h3 class="d">Fit.</h3><p>A sculpted heel and flat laces that stay tied. Fit that feels right on the first walk.</p></article>
+  <div class="pgl"><i></i></div>
+ </div>
+</section>
+
+<section class="sec stats">
+ <h2 class="d sp">By the<br>numbers.</h2>
+ <div class="gr">
+  <div class="r"><b class="d" data-n="14">0</b><span>recycled bottles in every pair</span></div>
+  <div class="r"><b class="d" data-n="212" data-s=" g">0</b><span>for a size 9 Tide 01</span></div>
+  <div class="r"><b class="d" data-n="60" data-s=" days">0</b><span>of free returns</span></div>
+  <div class="r"><b class="d" data-n="500">0</b><span>pairs in the Petal run</span></div>
+ </div>
+</section>
+
+<section class="sec" id="rack">
+ <h2 class="d sp">The rack.</h2>
+ <div class="rack r">
+  <div class="rk" id="rk"><canvas id="c3" aria-label="3D shoe rack. Click a pair to take it down."></canvas>
+   <button class="tg" data-i="0">TIDE 01</button><button class="tg" data-i="1">EMBER 02</button><button class="tg" data-i="2">MOSS 03</button><button class="tg" data-i="3">PETAL 04</button>
+   <button class="back off" id="bk">&larr; Back to rack</button></div>
+  <div id="pn" aria-live="polite"></div>
+ </div>
+</section>
+
+<section class="sec" id="buy">
+ <h2 class="d sp">Get<br>yours.</h2>
+ <div class="drop r" id="drop"><div class="dh"><span class="live" aria-hidden="true"></span><b class="d" id="dn"></b></div><div class="cd" id="cd" role="timer" aria-label="Time left in the drop"></div><div class="dbar"><i id="dbf"></i></div><div class="dm"><span id="dl" aria-live="polite"></span><button class="sm2" id="dg">Get this drop</button></div></div>
+ <div class="buy r">
+  <div class="bv" id="bv"><div class="bn d" id="bn"></div><svg id="bs" viewBox="0 0 620 300" role="img" aria-label="Selected shoe"><use href="#shoe"/></svg><div class="th" id="th" role="group" aria-label="Choose a model"></div></div>
+  <div id="bp"></div>
+ </div>
+</section>
+
+<section class="sec" id="reviews">
+ <h2 class="d sp">Loved<br>by runners.</h2>
+ <div class="rvh r"><div class="avg"><b class="d" id="ra"></b><div id="rs" aria-hidden="true"></div><small id="rn"></small></div><div id="rb"></div></div>
+ <div class="fl" id="rf" role="group" aria-label="Filter reviews"></div>
+ <div class="rvg" id="rg"></div>
+ <h3 class="d wt">On their feet.</h3>
+ <div class="wall" id="wl"></div>
+ <p class="smp">Sample reviews and photos for demo. Replace them with real, verified ones before launch.</p>
+</section>
+
+<footer>
+ <p style="font-size:clamp(1.6rem,4vw,2.6rem);font-style:italic">Your next step is waiting.</p>
+ <a class="d" href="#top" data-brand>HASTE</a>
+ <small>Free returns for 60 days. Pairs ship from Porto in 2 days.</small>
+</footer>
+
+<div id="sb" role="region" aria-label="Quick buy"><div class="sbi"><i class="dot" id="sbd"></i><div><b id="sbn"></b><small id="sbp"></small></div></div><select id="sbs" aria-label="Size"></select><button class="sbb" id="sbb">Add to bag</button></div>
+<div id="xm" role="dialog" aria-modal="true" aria-labelledby="xt"><div class="xb"><button class="xc" data-x aria-label="Close">&times;</button><p class="xk">Before you go</p><h3 class="d" id="xt">Take 10% off your first pair.</h3><p>Join the drop list for first access to limited runs.</p><form id="xf" novalidate><input id="xe" type="email" placeholder="you@email.com" autocomplete="email" aria-label="Email address"><button class="cta" type="submit">Unlock 10% off</button></form><span class="er" id="xr"></span><small>Drop news only. Unsubscribe anytime.</small></div></div>
+<div id="ov"></div>
+<aside id="cart" role="dialog" aria-modal="true" aria-label="Shopping bag" tabindex="-1"><div class="hd"><b class="d" id="ct">Bag</b><button data-act="close" aria-label="Close bag">&times;</button></div><div id="cb2"></div></aside>
+<div id="ts" role="status" aria-live="polite"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "haste-shoes",
+  "version": "1.0.0",
+  "description": "Concept sneaker storefront with a real-time 3D shoe, shoe rack, scroll animation and a demo checkout.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "npx serve .",
+    "check": "node --check js/config.js && node --check js/scene.js && node --check js/shop.js"
+  }
+}
